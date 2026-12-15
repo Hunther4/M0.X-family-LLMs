@@ -22,6 +22,12 @@ Medido en **AMD Ryzen 5 7600X (stock)** con `scripts/evaluation/benchmark_infere
 | **M0.1-Mini** | ~69.6M | Entrenado hasta **step 7,684** · **loss 2.36** (12.36M tok en corrida SFT) | **34.6** / **39.2 tok/s** (+13.2%) | **34.1 ms** / **16.5 ms** | **785 ms** (~40.8 tok/s) |
 | **M0.1** | ~99.7M | **Step 0** (arquitectura y checkpoint base listos, preentrenamiento pendiente) | **31.0** / **33.5 tok/s** (+8.1%) | **45.1 ms** / **22.0 ms** | **914 ms** (~35.0 tok/s) |
 
+## Arquitectura
+
+<p align="center">
+  <img src="./assets/architecture.svg" alt="M0.X Architecture Pipeline" width="100%" />
+</p>
+
 ## Qué incluye
 
 - **Atención y arquitectura (`src/transformer/`):** Multi-head Latent Attention (MLA, `kv_c_dim=128`, `rope_dim=16`), Cross-Layer KV Reuse (`kv_sharing_interval=2`), Partial RoPE (`0.25`), `RMSNorm` en FP32, SwiGLU con *clamping* (`10.0`) y MoE con experto compartido + ruteo `sqrtsoftplus`.
@@ -33,7 +39,7 @@ Medido en **AMD Ryzen 5 7600X (stock)** con `scripts/evaluation/benchmark_infere
 
 ```text
 M0.X-family-LLMs/
-├── assets/                   # Banner del README
+├── assets/                   # Banner y diagrama de arquitectura del README
 ├── models/m01-transformer/   # Código, configs, scripts y tests de M0.1 / M0.1-Mini
 ├── docs/                     # Bitácoras de sesiones de entrenamiento
 ├── runs/                     # Métricas y perfiles de corridas (checkpoints ignorados)
