@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-label="M0.X-family-LLMs Banner">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1020"/>
+      <stop offset="55%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#f43f5e"/>
+    </linearGradient>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#162033"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer container -->
+  <rect x="8" y="8" width="1184" height="404" rx="20" fill="url(#bg)" stroke="#1e293b" stroke-width="2"/>
+
+  <!-- Subtle top glow bar -->
+  <rect x="48" y="34" width="1104" height="3" rx="1.5" fill="url(#accent)" opacity="0.85"/>
+
+  <!-- Title & subtitle -->
+  <text x="52" y="96" fill="#f8fafc" font-family="Segoe UI, Inter, -apple-system, sans-serif" font-size="44" font-weight="800" letter-spacing="-0.5">M0.X-family-LLMs</text>
+
+  <!-- Pill badge next to title -->
+  <rect x="455" y="64" width="215" height="32" rx="16" fill="#172554" stroke="#38bdf8" stroke-width="1.2"/>
+  <text x="562.5" y="85" text-anchor="middle" fill="#7dd3fc" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="700" letter-spacing="0.8">PYTORCH · FROM SCRATCH</text>
+
+  <text x="52" y="132" fill="#94a3b8" font-family="Segoe UI, Inter, -apple-system, sans-serif" font-size="18">Decoder-only LLMs (MLA + MoE + Custom Kernels) · Español / Latam · AMD ROCm</text>
+
+  <!-- Status bar -->
+  <rect x="52" y="156" width="1096" height="40" rx="10" fill="#0f172a" stroke="#1e293b" stroke-width="1.5"/>
+  <circle cx="76" cy="176" r="5" fill="#22c55e"/>
+  <text x="92" y="181" fill="#cbd5e1" font-family="Consolas, Menlo, monospace" font-size="14">M0.1-Mini (69.6M): entrenado hasta step 7,684 (loss 2.36)  |  M0.1 (99.7M): arquitectura lista (step 0)</text>
+
+  <!-- 4 Metric Cards -->
+  <!-- Card 1: Generation -->
+  <rect x="52" y="218" width="256" height="156" rx="14" fill="url(#cardBg)" stroke="#38bdf8" stroke-width="1.5" stroke-opacity="0.55"/>
+  <text x="74" y="268" fill="#38bdf8" font-family="Segoe UI, Inter, sans-serif" font-size="36" font-weight="800">39.2 tok/s</text>
+  <text x="74" y="300" fill="#e2e8f0" font-family="Segoe UI, Inter, sans-serif" font-size="15" font-weight="600">Generación (CPU)</text>
+  <text x="74" y="328" fill="#94a3b8" font-family="Consolas, monospace" font-size="12.5">M0.1-Mini · +PrefixCache</text>
+  <text x="74" y="348" fill="#64748b" font-family="Consolas, monospace" font-size="12">34.6 tok/s uncached (+13.2%)</text>
+
+  <!-- Card 2: Prefill -->
+  <rect x="332" y="218" width="256" height="156" rx="14" fill="url(#cardBg)" stroke="#818cf8" stroke-width="1.5" stroke-opacity="0.55"/>
+  <text x="354" y="268" fill="#a5b4fc" font-family="Segoe UI, Inter, sans-serif" font-size="36" font-weight="800">34.1 ms</text>
+  <text x="354" y="300" fill="#e2e8f0" font-family="Segoe UI, Inter, sans-serif" font-size="15" font-weight="600">Prefill p50 (CPU)</text>
+  <text x="354" y="328" fill="#94a3b8" font-family="Consolas, monospace" font-size="12.5">16.5 ms con PrefixCache</text>
+  <text x="354" y="348" fill="#64748b" font-family="Consolas, monospace" font-size="12">M0.1 (100M): 45.1 ms p50</text>
+
+  <!-- Card 3: Decode -->
+  <rect x="612" y="218" width="256" height="156" rx="14" fill="url(#cardBg)" stroke="#34d399" stroke-width="1.5" stroke-opacity="0.55"/>
+  <text x="634" y="268" fill="#34d399" font-family="Segoe UI, Inter, sans-serif" font-size="36" font-weight="800">40.8 tok/s</text>
+  <text x="634" y="300" fill="#e2e8f0" font-family="Segoe UI, Inter, sans-serif" font-size="15" font-weight="600">Decode p50 (CPU)</text>
+  <text x="634" y="328" fill="#94a3b8" font-family="Consolas, monospace" font-size="12.5">785 ms / 32 tokens</text>
+  <text x="634" y="348" fill="#64748b" font-family="Consolas, monospace" font-size="12">M0.1 (100M): 35.0 tok/s</text>
+
+  <!-- Card 4: Training Status -->
+  <rect x="892" y="218" width="256" height="156" rx="14" fill="url(#cardBg)" stroke="#f59e0b" stroke-width="1.5" stroke-opacity="0.55"/>
+  <text x="914" y="268" fill="#fbbf24" font-family="Segoe UI, Inter, sans-serif" font-size="36" font-weight="800">2.36 Loss</text>
+  <text x="914" y="300" fill="#e2e8f0" font-family="Segoe UI, Inter, sans-serif" font-size="15" font-weight="600">Estado M0.1-Mini</text>
+  <text x="914" y="328" fill="#94a3b8" font-family="Consolas, monospace" font-size="12.5">Step 7,684 · 12.36M tok</text>
+  <text x="914" y="348" fill="#64748b" font-family="Consolas, monospace" font-size="12">MLA + MoE · 32k ctx · 16k BPE</text>
+</svg>
