@@ -35,9 +35,8 @@ archive/
 *.exe
 *.dll
 *.pdb
-monitoreo_electrico/LibreHardwareMonitor/
-monitoreo_electrico/power_telemetry_go.csv
-monitoreo_electrico/historico_telemetria/
+monitoreo_electrico/
+LEEME_MONITOR_WINDOWS.md
 
 # Root workspace symlinks (models live under models/)
 /M0.1
