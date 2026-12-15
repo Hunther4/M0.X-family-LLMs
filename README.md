@@ -13,9 +13,9 @@
 
 Modelos de lenguaje *decoder-only* escritos desde cero en PyTorch, orientados a español / Latam y pensados para entrenar e inferir en local sobre hardware AMD.
 
-## Estado real y Benchmarks (CPU)
+## Estado real y Benchmarks (CPU · PyTorch base)
 
-Medido con `scripts/evaluation/benchmark_inference.py` (PyTorch 2.15 CPU, *greedy decoding*, 32 tokens generados, 2 repeticiones por prompt, `outputs_match=true` con `PromptPrefixCache`):
+Medido en **AMD Ryzen 5 7600X (stock)** con `scripts/evaluation/benchmark_inference.py` en **PyTorch 2.15 base (FP32, sin GGUF ni cuantización)**, *greedy decoding*, 32 tokens generados, 2 repeticiones por prompt (`outputs_match=true` con `PromptPrefixCache`):
 
 | Modelo | Parámetros | Estado actual | Generación (uncached / cached) | Prefill p50 (uncached / cached) | Decode p50 (32 tok) |
 | :--- | :--- | :--- | :--- | :--- | :--- |

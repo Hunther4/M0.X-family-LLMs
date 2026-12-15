@@ -40,21 +40,21 @@
   <!-- Card 1: Generation -->
   <rect x="52" y="218" width="256" height="156" rx="14" fill="url(#cardBg)" stroke="#38bdf8" stroke-width="1.5" stroke-opacity="0.55"/>
   <text x="74" y="268" fill="#38bdf8" font-family="Segoe UI, Inter, sans-serif" font-size="36" font-weight="800">39.2 tok/s</text>
-  <text x="74" y="300" fill="#e2e8f0" font-family="Segoe UI, Inter, sans-serif" font-size="15" font-weight="600">Generación (CPU)</text>
-  <text x="74" y="328" fill="#94a3b8" font-family="Consolas, monospace" font-size="12.5">M0.1-Mini · +PrefixCache</text>
+  <text x="74" y="300" fill="#e2e8f0" font-family="Segoe UI, Inter, sans-serif" font-size="15" font-weight="600">Generación (7600X stock)</text>
+  <text x="74" y="328" fill="#94a3b8" font-family="Consolas, monospace" font-size="12.5">PyTorch base (sin GGUF)</text>
   <text x="74" y="348" fill="#64748b" font-family="Consolas, monospace" font-size="12">34.6 tok/s uncached (+13.2%)</text>
 
   <!-- Card 2: Prefill -->
   <rect x="332" y="218" width="256" height="156" rx="14" fill="url(#cardBg)" stroke="#818cf8" stroke-width="1.5" stroke-opacity="0.55"/>
   <text x="354" y="268" fill="#a5b4fc" font-family="Segoe UI, Inter, sans-serif" font-size="36" font-weight="800">34.1 ms</text>
-  <text x="354" y="300" fill="#e2e8f0" font-family="Segoe UI, Inter, sans-serif" font-size="15" font-weight="600">Prefill p50 (CPU)</text>
+  <text x="354" y="300" fill="#e2e8f0" font-family="Segoe UI, Inter, sans-serif" font-size="15" font-weight="600">Prefill p50 (7600X stock)</text>
   <text x="354" y="328" fill="#94a3b8" font-family="Consolas, monospace" font-size="12.5">16.5 ms con PrefixCache</text>
   <text x="354" y="348" fill="#64748b" font-family="Consolas, monospace" font-size="12">M0.1 (100M): 45.1 ms p50</text>
 
   <!-- Card 3: Decode -->
   <rect x="612" y="218" width="256" height="156" rx="14" fill="url(#cardBg)" stroke="#34d399" stroke-width="1.5" stroke-opacity="0.55"/>
   <text x="634" y="268" fill="#34d399" font-family="Segoe UI, Inter, sans-serif" font-size="36" font-weight="800">40.8 tok/s</text>
-  <text x="634" y="300" fill="#e2e8f0" font-family="Segoe UI, Inter, sans-serif" font-size="15" font-weight="600">Decode p50 (CPU)</text>
+  <text x="634" y="300" fill="#e2e8f0" font-family="Segoe UI, Inter, sans-serif" font-size="15" font-weight="600">Decode p50 (7600X stock)</text>
   <text x="634" y="328" fill="#94a3b8" font-family="Consolas, monospace" font-size="12.5">785 ms / 32 tokens</text>
   <text x="634" y="348" fill="#64748b" font-family="Consolas, monospace" font-size="12">M0.1 (100M): 35.0 tok/s</text>
 
